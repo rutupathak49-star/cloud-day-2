@@ -7,7 +7,7 @@
 - What did Google look after? Application, updates, servers and saving.
 
 ## Task 2: PaaS (GitHub Pages)
-- My live website: https://rutupathak49-star.github.io/cloud-day-2/
+- My live website:  https://rutupathak49-star.github.io/cloud-day-2/
 - What did you give GitHub? Website code (HTML).
 - What did GitHub look after? Server, web address, HTTPS and publishing.
 
